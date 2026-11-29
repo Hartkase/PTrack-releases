@@ -38,13 +38,19 @@ recorded, check that the meter is turned on in the game's options.
 Type **`/ptrack`** to open the graph.
 
 - **One character:** every fight, grouped by level, with each level's median and
-  a trend line. Underneath: your average item level, with a mark where your gear
-  changed.
-- **All characters:** levels 1–60, with a line for each character's median at
-  each level, in class colours.
-- **Choices:** DPS or HPS, and hide very short fights.
-- **Level slider:** drag its two handles to show a range of levels.
+  one trend line across the levels shown. Underneath: your average item level,
+  with a mark where your gear changed.
+- **All characters:** a line for each character's median at each level, in class
+  colours.
 - **Hover** over a fight for its details.
+
+**Options:** click the cog, or type `/ptrack options`, to choose DPS or HPS, hide
+very short fights, show all characters, size levels by their number of fights,
+pick a range of levels with the two-handled slider, and make the background more
+see-through.
+
+**Size:** drag the bottom-right corner. Right-click it for the standard size.
+Small windows leave out the captions and the item level section.
 
 DPS and HPS are your damage or healing divided by the time *you* spent in
 combat, so they may not match the damage meter. Where your combat time is not
@@ -67,8 +73,9 @@ This is an early release, tried mainly on solo play in the open world.
 
 - **Dungeons and raids** have not been tried.
 - **Pet damage:** we have not checked whether your figures include it.
-- **Enemy colours** in the fight details have not been compared with the game's
-  own tooltips. An enemy you never targeted shows no level.
+- **Enemy colours** in the fight details have had only limited checking; please
+  report any that differ from the game's. An enemy you never targeted shows no
+  level.
 - **Gear change details** may show an item number instead of its name.
 
 ## Reporting something
