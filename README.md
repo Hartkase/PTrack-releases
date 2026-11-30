@@ -22,8 +22,9 @@ This repository holds downloads only. The source lives in a private repo.
    World of Warcraft\_forever_\Interface\AddOns\PTrack\PTrack.toc
    ```
 
-3. Restart the game, or type `/reload` if you are already logged in. WoW only
-   loads addon code at login, so a copied folder does nothing until then.
+3. If the game is running, quit it completely and start it again. WoW only
+   loads an addon's files when it starts or reloads, and a `/reload` may miss
+   newly added ones.
 
 To update, delete the old `PTrack` folder and unzip the new one in its place.
 Your recorded fights are kept: they are saved elsewhere.
@@ -35,22 +36,36 @@ damage or healing is recorded when combat ends. Earlier fights cannot be added.
 It takes its figures from the game's built-in damage meter; if nothing is being
 recorded, check that the meter is turned on in the game's options.
 
-Type **`/ptrack`** to open the graph.
+Click the **minimap button**, or type **`/pt`** (or `/ptrack`), to show or hide
+the graph. Right-click the button for the options; drag it to move it.
 
-- **One character:** every fight, grouped by level, with each level's median and
-  one trend line across the levels shown. Underneath: your average item level,
-  with a mark where your gear changed.
+- **One character:** every fight as a dot, grouped by level, with each level's
+  median and one trend line across the levels shown. Dots are coloured as solo,
+  party, raid or PvP, with a line where one gives way to another. PvP means you
+  targeted an enemy or duelling player during the fight.
+- **Item level:** underneath, your average item level, with a dot where your gear
+  changed. Point at a dot to see the item level and items before and after.
 - **All characters:** a line for each character's median at each level, in class
   colours.
 - **Hover** over a fight for its details.
+- **A new fight** flashes with its figure while the window is open. If your
+  settings hide it, it says why.
+- **HPS:** fights with no healing get no dot and do not count towards the median
+  or trend. They keep their place, so the DPS and HPS graphs line up.
 
-**Options:** click the cog, or type `/ptrack options`, to choose DPS or HPS, hide
-very short fights, show all characters, size levels by their number of fights,
-pick a range of levels with the two-handled slider, and make the background more
-see-through.
+**Options:** click the cog, or type `/ptrack options`.
 
-**Size:** drag the bottom-right corner. Right-click it for the standard size.
-Small windows leave out the captions and the item level section.
+- **View:** this character or all characters; the item level graph on or off;
+  size levels by their number of fights.
+- DPS or HPS, and hiding very short fights.
+- **Include:** which of solo, party, raid and PvP to show.
+- A range of levels, with the two-handled slider.
+- How see-through the background is and, separately, the graphs and text.
+
+**Window:** drag it to move it; drag the bottom-right corner to resize it, and
+right-click that corner for the standard size. **lock**, in the same corner,
+holds it in place. Small windows leave out the captions and the item level graph.
+Escape does not close it: use the cross, the minimap button or `/pt`.
 
 DPS and HPS are your damage or healing divided by the time *you* spent in
 combat, so they may not match the damage meter. Where your combat time is not
@@ -71,12 +86,14 @@ account.
 
 This is an early release, tried mainly on solo play in the open world.
 
-- **Dungeons and raids** have not been tried.
+- **Dungeons, raids and PvP** have not been tried, so the raid and PvP colours
+  have not been seen working.
 - **Pet damage:** we have not checked whether your figures include it.
 - **Enemy colours** in the fight details have had only limited checking; please
   report any that differ from the game's. An enemy you never targeted shows no
   level.
 - **Gear change details** may show an item number instead of its name.
+- **The minimap button** assumes a round minimap.
 
 ## Reporting something
 
