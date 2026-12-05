@@ -65,7 +65,7 @@ the graph. Right-click the button for the options; drag it to move it.
 - **View:** this character or all characters; the item level and stat graphs on
   or off; size levels by their number of fights. Comparing all characters, the
   stat graph shows one stat: the one you picked most recently.
-- DPS or HPS, and hiding very short fights.
+- DPS or HPS, hiding very short fights and, in DPS, those below a minimum DPS.
 - **Include:** which of solo, party, raid and PvP to show.
 - A range of levels, with the two-handled slider.
 - How see-through the background is and, separately, the graphs and text.
